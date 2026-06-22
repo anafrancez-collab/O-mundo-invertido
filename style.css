@@ -1,0 +1,16 @@
+body {
+    background-color: rgba(43, 75, 216, 0.486);
+    color:white ;
+    font-family:font-family "Playfair", serif; 
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    height: 700px;
+    margin: 0;
+}
+
+button{
+background-color: rgb(8, 119, 223);
+color: white;
+ont-family:font-family "Playfair", serif; 
+}
